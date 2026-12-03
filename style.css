@@ -1,0 +1,354 @@
+
+/* ==================================================
+   1. CONFIGURAÇÕES GERAIS
+   ================================================== */
+
+/* Configuração geral de todos os elementos */
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Fundo e aparência da página */
+
+body {
+    background-color: #fffaf7;
+    color: #51483f;
+    line-height: 1.6;
+}
+
+
+/* ==================================================
+   2. MENU SUPERIOR
+   ================================================== */
+
+/* Fundo do menu e fixação no topo da página */
+
+#topo {
+    background-color: #b9ccfa;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+/* Organização dos elementos do menu */
+
+.navbar {
+    padding: 8px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Organização do logo e do nome */
+
+.botao_roupa {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #796b5d;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+/* Tamanho da imagem do logo */
+
+.botao_roupa img {
+    width: 35px;
+    height: 35px;
+}
+
+/* Organização dos links do menu */
+
+.menu-lista {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+/* Aparência dos links */
+
+.menu-lista li a {
+    color: #51483f;
+    text-decoration: none;
+}
+
+/* Efeito ao passar o mouse nos links */
+
+.menu-lista li a:hover {
+    color: #fff;
+}
+
+/* Aparência do botão Contato */
+
+.btn-destaque {
+    background-color: #796b5d;
+    padding: 7px 14px;
+    border-radius: 5px;
+    color: #fff !important;
+}
+
+
+/* ==================================================
+   3. APRESENTAÇÃO INICIAL
+   ================================================== */
+
+/* Fundo rosa e organização da apresentação */
+
+.apresentacao {
+    background-color: #f5e9e2;
+    padding: 60px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Espaço destinado ao texto */
+
+.apresentacao-texto {
+    width: 50%;
+}
+
+/* Texto pequeno de destaque */
+
+.subtitulo {
+    color: #b58b70;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Título principal */
+
+.apresentacao h1 {
+    color: #796b5d;
+    font-size: 2.1rem;
+    margin: 15px 0;
+}
+
+/* Aparência do botão principal */
+
+.btn-principal {
+    display: inline-block;
+    background-color: #b58b70;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+/* Tamanho da imagem principal */
+
+.apresentacao img {
+    width: 320px;
+    border-radius: 10px;
+}
+
+
+/* ==================================================
+   4. SEÇÃO SOBRE
+   ================================================== */
+
+/* Espaçamento da seção */
+
+#sobre {
+    padding: 40px 0;
+}
+
+/* Organização da imagem e do texto */
+
+.secao-sobre {
+    padding: 70px 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Tamanho da fotografia */
+
+.secao-sobre img {
+    width: 45%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Espaço destinado ao texto */
+
+.sobre-texto {
+    width: 50%;
+}
+
+/* Aparência do título */
+
+.secao-sobre h2 {
+    color: #796b5d;
+    font-size: 2rem;
+    margin: 10px 0;
+}
+
+
+/* ==================================================
+   5. SEÇÃO DE SERVIÇOS
+   ================================================== */
+
+/* Fundo e espaçamento da seção */
+
+.secao-servicos {
+    background-color: #f5e9e2;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Títulos das seções */
+
+.titulo-secao {
+    color: #796b5d;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+/* Organização dos cartões */
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+/* Aparência dos cartões */
+
+.card {
+    background-color: #fff;
+    width: 280px;
+    padding: 30px;
+    border-radius: 10px;
+    border-top: 4px solid #c8d5e8;
+    box-shadow: 0 4px 15px #ddd;
+    text-decoration: none;
+    color: #51483f;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse nos cartões */
+
+.card:hover {
+    background-color: #fffaf7;
+}
+
+/* Destaque do cartão central */
+
+.card.card-destaque {
+    border-top: 4px solid #b9ccfa;
+}
+
+/* Tamanho dos ícones */
+
+.card-icone {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+/* Títulos dos cartões */
+
+.card h3 {
+    color: #796b5d;
+    margin-bottom: 10px;
+}
+
+/* Descrições dos cartões */
+
+.card p {
+    color: #74695f;
+    font-size: 0.95rem;
+}
+
+/* Texto de contato dos cartões */
+
+.preco {
+    display: block;
+    color: #829bb5;
+    font-size: 0.85rem;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+/* ==================================================
+   6. GALERIA
+   ================================================== */
+
+/* Espaçamento e alinhamento da galeria */
+
+.secao-galeria {
+    padding: 80px 3%;
+    text-align: center;
+}
+
+/* Organização dos cartões de fotografias */
+
+.galeria-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 45px;
+}
+
+/* Aparência e tamanho dos cartões */
+
+.galeria-item {
+    background-color: #fff;
+    width: 30%;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px #ddd;
+}
+
+/* Tamanho das fotografias */
+
+.galeria-item img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Texto abaixo de cada fotografia */
+
+.galeria-item p {
+    color: #74695f;
+    font-size: 1rem;
+    margin-top: 15px;
+    padding: 8px;
+}
+
+
+/* ==================================================
+   7. RODAPÉ
+   ================================================== */
+
+/* Fundo e organização do rodapé */
+
+#contato {
+    background-color: #796b5d;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+/* Texto complementar do rodapé */
+
+.subtexto {
+    font-size: 0.85rem;
+    color: #f1f4f8;
+    margin-top: 20px;
+}
