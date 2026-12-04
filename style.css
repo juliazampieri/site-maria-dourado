@@ -1,195 +1,150 @@
-
-/* ==================================================
-   1. CONFIGURAÇÕES GERAIS
-   ================================================== */
-
-/* Configuração geral de todos os elementos */
-
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
     font-family: 'Segoe UI', Tahoma, sans-serif;
 }
 
-/* Fundo e aparência da página */
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     background-color: #fffaf7;
     color: #51483f;
-    line-height: 1.6;
+    padding-top: 85px;
 }
 
-
-/* ==================================================
-   2. MENU SUPERIOR
-   ================================================== */
-
-/* Fundo do menu e fixação no topo da página */
-
 #topo {
-    background-color: #b9ccfa;
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     z-index: 100;
+    background-color: #b9ccfa;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
-/* Organização dos elementos do menu */
-
 .navbar {
-    padding: 8px 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 15px 7%;
 }
-
-/* Organização do logo e do nome */
 
 .botao_roupa {
     display: flex;
     align-items: center;
-    gap: 8px;
-    color: #796b5d;
-    font-size: 1.3rem;
+    gap: 10px;
+    font-size: 1.4rem;
     font-weight: bold;
+    color: #51483f;
 }
-
-/* Tamanho da imagem do logo */
 
 .botao_roupa img {
-    width: 35px;
-    height: 35px;
+    width: 45px;
+    height: 45px;
 }
-
-/* Organização dos links do menu */
 
 .menu-lista {
-    list-style: none;
     display: flex;
-    gap: 30px;
     align-items: center;
+    gap: 25px;
+    list-style: none;
 }
 
-/* Aparência dos links */
-
-.menu-lista li a {
-    color: #51483f;
+.menu-lista a {
     text-decoration: none;
+    color: #51483f;
+    font-weight: 600;
+    transition: 0.3s;
 }
 
-/* Efeito ao passar o mouse nos links */
-
-.menu-lista li a:hover {
-    color: #fff;
+.menu-lista a:hover {
+    color: #796b5d;
 }
-
-/* Aparência do botão Contato */
 
 .btn-destaque {
     background-color: #796b5d;
-    padding: 7px 14px;
-    border-radius: 5px;
-    color: #fff !important;
+    color: white !important;
+    padding: 10px 18px;
+    border-radius: 20px;
 }
-
-
-/* ==================================================
-   3. APRESENTAÇÃO INICIAL
-   ================================================== */
-
-/* Fundo rosa e organização da apresentação */
 
 .apresentacao {
-    background-color: #f5e9e2;
-    padding: 60px 10%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    gap: 30px;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 80px 10%;
+    min-height: 500px;
 }
-
-/* Espaço destinado ao texto */
 
 .apresentacao-texto {
-    width: 50%;
+    width: 55%;
 }
-
-/* Texto pequeno de destaque */
 
 .subtitulo {
     color: #b58b70;
     font-weight: bold;
-    font-size: 0.9rem;
+    letter-spacing: 1px;
 }
-
-/* Título principal */
 
 .apresentacao h1 {
     color: #796b5d;
-    font-size: 2.1rem;
-    margin: 15px 0;
+    font-size: 2.8rem;
+    margin: 20px 0;
 }
 
-/* Aparência do botão principal */
+.apresentacao p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.apresentacao img {
+    width: 40%;
+    max-width: 400px;
+    border-radius: 15px;
+}
 
 .btn-principal {
     display: inline-block;
     background-color: #b58b70;
-    color: #fff;
+    color: white;
     text-decoration: none;
-    padding: 12px 22px;
-    border-radius: 6px;
-    margin-top: 15px;
+    padding: 13px 22px;
+    border-radius: 25px;
+    transition: 0.3s;
 }
 
-/* Tamanho da imagem principal */
-
-.apresentacao img {
-    width: 320px;
-    border-radius: 10px;
+.btn-principal:hover {
+    background-color: #796b5d;
 }
-
-
-/* ==================================================
-   4. SEÇÃO SOBRE
-   ================================================== */
-
-/* Espaçamento da seção */
 
 #sobre {
-    padding: 40px 0;
+    background-color: #f5e9e2;
+    padding: 80px 10%;
 }
 
-/* Organização da imagem e do texto */
-
 .secao-sobre {
-    padding: 70px 7%;
     display: flex;
-    justify-content: center;
     align-items: center;
     gap: 50px;
 }
 
-/* Tamanho da fotografia */
-
-.secao-sobre img {
+.secao-sobre>img {
     width: 45%;
-    height: auto;
-    border-radius: 10px;
+    border-radius: 15px;
 }
 
-/* Organização e espaçamento da história */
-
 .sobre-texto {
-    width: 50%;
+    width: 55%;
     display: flex;
     flex-direction: column;
     gap: 15px;
     text-align: justify;
 }
-
-/* Aparência do título */
 
 .secao-sobre h2 {
     color: #796b5d;
@@ -197,27 +152,15 @@ body {
     margin: 0;
 }
 
-/* Organização dos parágrafos */
-
 .sobre-texto p {
     line-height: 1.8;
     margin: 0;
 }
 
-
-/* ==================================================
-   5. SEÇÃO DE SERVIÇOS
-   ================================================== */
-
-/* Fundo e espaçamento da seção */
-
 .secao-servicos {
-    background-color: #f5e9e2;
-    padding: 60px 20px;
+    padding: 80px 10%;
     text-align: center;
 }
-
-/* Títulos das seções */
 
 .titulo-secao {
     color: #796b5d;
@@ -225,165 +168,183 @@ body {
     margin-bottom: 15px;
 }
 
-/* Organização dos cartões */
+.secao-servicos>p,
+.secao-galeria>p {
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
 
 .cards-container {
     display: flex;
     justify-content: center;
+    align-items: stretch;
     gap: 25px;
-    flex-wrap: wrap;
-    margin-top: 35px;
 }
-
-/* Aparência dos cartões */
 
 .card {
-    background-color: #fff;
-    width: 280px;
-    padding: 30px;
-    border-radius: 10px;
-    border-top: 4px solid #c8d5e8;
-    box-shadow: 0 4px 15px #ddd;
-    text-decoration: none;
+    background-color: #f5e9e2;
     color: #51483f;
+    text-decoration: none;
+    width: 33.33%;
+    padding: 30px 25px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
-
-/* Efeito ao passar o mouse nos cartões */
 
 .card:hover {
-    background-color: #fffaf7;
+    transform: translateY(-5px);
 }
 
-/* Destaque do cartão central */
-
-.card.card-destaque {
-    border-top: 4px solid #b9ccfa;
+.card-destaque {
+    background-color: #b9ccfa;
 }
-
-/* Tamanho dos ícones */
 
 .card-icone {
     font-size: 2.5rem;
     margin-bottom: 15px;
+    color: #796b5d;
 }
-
-/* Títulos dos cartões */
 
 .card h3 {
     color: #796b5d;
-    margin-bottom: 10px;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    min-height: 35px;
 }
-
-/* Descrições dos cartões */
 
 .card p {
-    color: #74695f;
-    font-size: 0.95rem;
+    text-align: justify;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    width: 100%;
+    flex-grow: 1;
 }
-
-/* Texto de contato dos cartões */
 
 .preco {
-    display: block;
-    color: #829bb5;
-    font-size: 0.85rem;
-    margin-top: 15px;
+    color: #796b5d;
     font-weight: bold;
+    margin-top: auto;
 }
-
-
-/* ==================================================
-   6. GALERIA
-   ================================================== */
-
-/* Espaçamento e alinhamento da galeria */
 
 .secao-galeria {
-    padding: 80px 3%;
+    background-color: #f5e9e2;
+    padding: 80px 10%;
     text-align: center;
 }
-
-/* Organização dos cartões de fotografias */
 
 .galeria-container {
     display: flex;
     justify-content: center;
-    align-items: flex-start;
-    gap: 30px;
-    flex-wrap: wrap;
-    margin-top: 45px;
+    gap: 25px;
 }
-
-/* Aparência e tamanho dos cartões */
 
 .galeria-item {
-    background-color: #fff;
-    width: 30%;
-    padding: 15px;
-    border-radius: 10px;
-    box-shadow: 0 4px 15px #ddd;
+    width: 33.33%;
+    background-color: #fffaf7;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
-
-/* Tamanho das fotografias */
 
 .galeria-item img {
     width: 100%;
-    border-radius: 8px;
+    height: 350px;
+    display: block;
+    object-fit: cover;
 }
-
-/* Texto abaixo de cada fotografia */
 
 .galeria-item p {
-    color: #74695f;
-    font-size: 1rem;
-    margin-top: 15px;
-    padding: 8px;
+    padding: 18px;
+    line-height: 1.6;
+    text-align: justify;
 }
-
-
-/* ==================================================
-   7. RODAPÉ
-   ================================================== */
-
-/* Fundo e organização do rodapé */
 
 #contato {
     background-color: #796b5d;
-    color: #fff;
+    color: white;
     text-align: center;
-    padding: 30px 20px;
-    margin-top: 50px;
+    padding: 50px 20px;
 }
 
-/* Texto complementar do rodapé */
-
-.subtexto {
-    font-size: 0.85rem;
-    color: #f1f4f8;
-    margin-top: 20px;
+#contato h2 {
+    margin-bottom: 15px;
 }
 
+#contato p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
 
-/* ==================================================
-   8. ANIMAÇÃO DO TÍTULO DE CONTATO
-   ================================================== */
-
-/* Efeito de piscar */
+#contato .subtexto {
+    font-size: 0.9rem;
+    margin-top: 25px;
+}
 
 @keyframes piscar {
-    0%, 100% {
+
+    0%,
+    100% {
         opacity: 1;
+        color: #ffff00;
     }
 
     50% {
         opacity: 0;
+        color: #ffff00;
     }
 }
-
-/* Animação somente no primeiro título do rodapé */
 
 #contato h2:first-child {
     animation: piscar 1s infinite;
     font-weight: bold;
+}
+
+@media (max-width: 800px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu-lista {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    body {
+        padding-top: 130px;
+    }
+
+    .apresentacao,
+    .secao-sobre,
+    .cards-container,
+    .galeria-container {
+        flex-direction: column;
+    }
+
+    .apresentacao-texto,
+    .apresentacao img,
+    .secao-sobre>img,
+    .sobre-texto,
+    .card,
+    .galeria-item {
+        width: 100%;
+    }
+
+    .apresentacao h1 {
+        font-size: 2rem;
+    }
+
+    .apresentacao,
+    #sobre,
+    .secao-servicos,
+    .secao-galeria {
+        padding: 50px 7%;
+    }
+
 }
